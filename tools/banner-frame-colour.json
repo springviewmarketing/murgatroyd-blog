@@ -1,0 +1,11 @@
+{
+  "out": "frame-colour-banner.jpg",
+  "width": 1600,
+  "gap": 6,
+  "gapColour": "#33cccc",
+  "quality": 0.84,
+  "panels": [
+    { "src": "incoming/DSCF9818.jpg", "weight": 0.62, "focus": 0.5 },
+    { "src": "incoming/DSCF9906.jpg", "weight": 0.38, "focus": 0.42 }
+  ]
+}
