@@ -1,0 +1,11 @@
+{
+  "out": "heart-health-eye-test-banner.jpg",
+  "width": 1600,
+  "gap": 6,
+  "gapColour": "#33cccc",
+  "quality": 0.84,
+  "panels": [
+    { "src": "incoming/DSCF8636.jpg", "weight": 0.5, "focus": 0.42 },
+    { "src": "incoming/DSCF8693.jpg", "weight": 0.5, "focus": 0.11 }
+  ]
+}
