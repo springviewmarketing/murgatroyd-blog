@@ -5,7 +5,7 @@ date: 2026-12-23
 category: Eye health
 image: heart-health-eye-test-banner.jpg
 image-mobile: aileen-murgatroyd-slit-lamp.jpg
-image-alt: Two photographs of Aileen Murgatroyd, one of our optometrists, taken at our Conisbrough practice: looking through the slit lamp microscope, and smiling in the testing room with an Optomap retina poster behind her
+image-alt: Two photographs of our optometrists: Phil Murgatroyd beside the eye testing equipment, and Aileen Murgatroyd looking through the slit lamp microscope
 image-focus: center 30%
 thumb-focus: 0% center
 summary: An eye test can show signs linked to your heart and circulation, but it can't diagnose heart disease. Here's what we can see, what the Dr. Noon retinal screening adds, what it costs, and when to see your GP instead.
